@@ -1,0 +1,2 @@
+- Easier data access without the necessity to traverse multiple arrays.
+- Namespaces
